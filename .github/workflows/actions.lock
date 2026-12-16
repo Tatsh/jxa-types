@@ -5,7 +5,7 @@ version: 'v0.0.3'
 workflows:
     '.github/workflows/codeql-actions.yml':
         - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
-        - 'github/codeql-action@915412ff23e8b7659517e607487dbeae018f2934'
+        - 'github/codeql-action@536ab0cf61cdc964bbc218ac93b5274e7c297b2c'
     '.github/workflows/codeql.yml':
         - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
         - 'github/codeql-action@915412ff23e8b7659517e607487dbeae018f2934'
@@ -69,6 +69,11 @@ dependencies:
         repo_id: 496012378
         uses:
             - 'actions/upload-artifact@bbbca2ddaa5d8feaa63e36b76fdaad77386f024f'
+    'github/codeql-action@536ab0cf61cdc964bbc218ac93b5274e7c297b2c':
+        ref: 'v4.39.7'
+        commit: 'sha1-536ab0cf61cdc964bbc218ac93b5274e7c297b2c'
+        owner_id: 9919
+        repo_id: 259445878
     'github/codeql-action@915412ff23e8b7659517e607487dbeae018f2934':
         ref: 'v4.39.5'
         commit: 'sha1-915412ff23e8b7659517e607487dbeae018f2934'
